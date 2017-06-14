@@ -1,9 +1,9 @@
-<h4><a name="aug"></a>Volume 3, Number 1/2/3, August 2015</h4>
+<h4><a name="aug"></a>Volume 3, Number 1/2, May 2017</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
-<td><a href="http://airccse.com/ijac/papers/3315ijac01.pdf" target="_blank"><b>Development of Eco-Friendly Flame Retardant Fabric Using Phosphorous Based Intumescences Chemistry</b> </a><br>
-Subhas Ghosh and Vikas Joshi, Eastern Michigan University, USA</td>
+<td><a href="http://airccse.com/ijac/papers/3217ijac01.pdf" target="_blank"><b>Fiber Optic Aided Spectrophotometric Determination of Gadolinium in FBR Reprocessing Streams </b> </a><br>
+S.Ganesh and N.K.Pandey, Indira Gandhi Centre for Atomic Research, India</td>
 </tr>
 </tbody>
 </table>
