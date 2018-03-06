@@ -1,3 +1,14 @@
+<h4><a name="aug"></a>Volume 4, Number 1, February 2018</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://airccse.com/ijac/papers/4118ijac01.pdf"target="_blank"><b>Removal of Toxic Chemicals and Biological Pollutants from Groundwater Wells Using Modified Downflow Hanging Sponge Reactor</b> </a><br>
+Abdou Saad El-Tabl and Mahmoud Sayed Ahmed Shahin, Menoufia University, Egypt</td>
+</tr>
+</tbody>
+</table>
+
+
 <h4><a name="aug"></a>Volume 3, Number 3/4, November 2017</h4>
 <table class="show" width="100%" align="center">
 <tbody>
