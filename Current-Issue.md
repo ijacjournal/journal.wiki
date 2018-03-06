@@ -8,6 +8,13 @@ Abdou Saad El-Tabl and Mahmoud Sayed Ahmed Shahin, Menoufia University, Egypt</t
 </tbody>
 </table>
 
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://airccse.com/ijac/papers/4118ijac02.pdf="_blank"><b>Metallo - Bioactive Compounds as Potential Novel Anticancer Therapy</b> </a><br>Abdou S. El-Tabl, Moshira M. Abd-El Wahed and Mohammed H. H. Abu-Setta, El-Menoufia University, Egypt</td>
+</tr>
+</tbody>
+</table>
 
 <h4><a name="aug"></a>Volume 3, Number 3/4, November 2017</h4>
 <table class="show" width="100%" align="center">
