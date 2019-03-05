@@ -1,3 +1,12 @@
+<h4><a name="aug"></a>Volume 5, Number 1, February 2019</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://airccse.com/ijac/papers/5119ijac01.pdf"target="_blank"><b>Study on the Properties of PTMG Oughener Modified Epoxy Resins </b> </a><br>
+Chenrui Shao, Hangzhou Foreign Languages School, China</td>
+</tr>
+</tbody>
+</table>
 <h4><a name="aug"></a>Volume 4, Number 1, February 2018</h4>
 <table class="show" width="100%" align="center">
 <tbody>
